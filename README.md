@@ -1,6 +1,6 @@
 # AnimatedTextureRect
 
-![icon](AnimatedTextureRect.svg) Animated version of Godot's node TextureRect, that can take a SpriteFrames and display its animations.
+![icon](AnimatedTextureRect.svg) Animated version of Godot's node TextureRect, that can take a SpriteFrames and display its animations similarly to AnimatedSprite2D.
 
 Written to be as close as possible to TextureRect, though it is written from scratch and does not inherit TextureRect
 
